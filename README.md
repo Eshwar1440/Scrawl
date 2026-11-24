@@ -5,24 +5,6 @@
 
 A notepad that lives in your Chrome side panel. Each window gets its own notepad, and notes are wiped when you close the window. If you close too fast, you have 5 minutes to undo.
 
-
----
-
-## What makes it different
-
-| | Persistent notepads | TempPad (session-wide) | **Scrawl** |
-|---|---|---|---|
-| Per-window isolation
-| Wipes when window closes
-| 5-min undo grace period
-| Right-click "Send to Scrawl"
-| Auto-expanding link cards
-| Window naming + color labels
-| Timestamp shortcut
-| Copy as plain or markdown
-
----
-
 ## Features
 
 **Window-scoped notes:** each Chrome window gets its own notepad. Opening a second window keeps your notes separate.
