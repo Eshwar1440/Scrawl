@@ -12,14 +12,14 @@ A notepad that lives in your Chrome side panel. Each window gets its own notepad
 
 | | Persistent notepads | TempPad (session-wide) | **Scrawl** |
 |---|---|---|---|
-| Per-window isolation | ❌ | ❌ | ✅ |
-| Wipes when window closes | ❌ | ❌ (browser restart) | ✅ |
-| 5-min undo grace period | ❌ | ❌ | ✅ |
-| Right-click "Send to Scrawl" | ❌ | ❌ | ✅ |
-| Auto-expanding link cards | ❌ | ❌ | ✅ |
-| Window naming + color labels | ❌ | ❌ | ✅ |
-| Timestamp shortcut | some | ❌ | ✅ |
-| Copy as plain or markdown | rare | ❌ | ✅ |
+| Per-window isolation
+| Wipes when window closes
+| 5-min undo grace period
+| Right-click "Send to Scrawl"
+| Auto-expanding link cards
+| Window naming + color labels
+| Timestamp shortcut
+| Copy as plain or markdown
 
 ---
 
